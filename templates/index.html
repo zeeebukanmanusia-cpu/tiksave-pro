@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikSave Pro - Download Video TikTok Tanpa Watermark HD Gratis</title>
+    <meta name="description" content="Cara tercepat download video TikTok tanpa watermark. Gratis, kualitas HD, dan bisa download MP3 musik TikTok.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        :root { --primary: #fe2c55; --dark: #121212; --light: #f8f9fa; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--light); color: var(--dark); scroll-behavior: smooth; }
+        
+        /* Navbar */
+        .navbar { background: #fff; border-bottom: 1px solid #eee; padding: 15px 0; }
+        .nav-link { font-weight: 500; margin-left: 20px; color: var(--dark) !important; }
+        .nav-link:hover { color: var(--primary) !important; }
+
+        /* Hero Downloader */
+        .hero { padding: 80px 0; background: #fff; }
+        .card-main { border: none; border-radius: 30px; box-shadow: 0 20px 60px rgba(0,0,0,0.08); padding: 30px; }
+        .input-group { background: #f1f3f5; border-radius: 20px; padding: 8px; border: 2px solid transparent; transition: 0.3s; }
+        .input-group:focus-within { border-color: var(--primary); background: #fff; }
+        .form-control { border: none; background: transparent; font-size: 1.1rem; }
+        .form-control:focus { box-shadow: none; background: transparent; }
+        .btn-download { background: var(--primary); border-radius: 15px; padding: 12px 40px; font-weight: 700; color: #fff; border: none; }
+        .btn-download:hover { background: #e0244a; }
+
+        /* Result Area */
+        .preview-card { border: none; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); background: #fff; overflow: hidden; }
+        .video-wrapper { border-radius: 15px; overflow: hidden; background: #000; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+        .author-img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .stats-badge { background: #f0f2f5; padding: 6px 12px; border-radius: 10px; font-size: 0.85rem; color: #555; margin-right: 8px; font-weight: 600; }
+
+        /* Sections */
+        .section-padding { padding: 80px 0; }
+        .section-title { font-weight: 700; margin-bottom: 50px; position: relative; display: inline-block; }
+        .section-title::after { content: ''; width: 60px; height: 4px; background: var(--primary); position: absolute; bottom: -12px; left: 50%; transform: translateX(-50%); border-radius: 2px; }
+        .feature-card { background: #fff; padding: 40px; border-radius: 25px; height: 100%; transition: 0.3s; border: 1px solid #eee; }
+        .feature-card:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(0,0,0,0.06); }
+        .icon-box { width: 70px; height: 70px; background: rgba(254, 44, 85, 0.1); color: var(--primary); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin: 0 auto 25px; }
+
+        /* Footer */
+        footer { background: var(--dark); color: #aaa; padding: 80px 0 30px; }
+        .footer-logo { font-size: 1.8rem; font-weight: 700; color: #fff !important; text-decoration: none; margin-bottom: 20px; display: block; }
+        .footer-link { color: #aaa; text-decoration: none; display: block; margin-bottom: 12px; transition: 0.2s; }
+        .footer-link:hover { color: #fff; padding-left: 5px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#"><i class="fab fa-tiktok text-danger me-2"></i>TikSave<span class="text-danger">Pro</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#features">Fitur</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#how-to">Cara Pakai</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container text-center">
+            <h1 class="display-5 fw-bold mb-3">Download Video TikTok <span class="text-danger">Tanpa Watermark</span></h1>
+            <p class="lead text-muted mb-5">Tempel tautan video dan unduh dalam kualitas HD secara gratis.</p>
+            
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card card-main">
+                        <div class="input-group">
+                            <input type="text" id="tiktokUrl" class="form-control" placeholder="https://www.tiktok.com/@user/video/123456789">
+                            <button class="btn btn-download" onclick="processVideo()" id="btnAction">
+                                <span id="btnText">Unduh</span>
+                                <div id="btnLoader" class="spinner-border spinner-border-sm d-none"></div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container mb-5" id="resultArea" style="display:none;">
+        <div class="row justify-content-center">
+            <div class="col-md-9">
+                <div class="card preview-card p-4">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <div class="video-wrapper">
+                                <video id="player" controls width="100%">
+                                    <source id="videoSource" src="" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="col-md-7 ps-md-4">
+                            <div class="d-flex align-items-center mb-3 mt-3 mt-md-0">
+                                <img id="authorImg" src="" class="author-img me-3">
+                                <div>
+                                    <h6 id="authorName" class="mb-0 fw-bold"></h6>
+                                    <small class="text-muted" id="authorUser"></small>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <span class="stats-badge"><i class="fas fa-heart text-danger"></i> <span id="statLike"></span></span>
+                                <span class="stats-badge"><i class="fas fa-comment text-primary"></i> <span id="statComment"></span></span>
+                                <span class="stats-badge"><i class="fas fa-play text-success"></i> <span id="statView"></span></span>
+                            </div>
+                            <p id="videoTitle" class="small text-muted mb-4"></p>
+                            <div class="d-grid gap-2">
+                                <a id="dlVideo" href="#" class="btn btn-dark btn-lg"><i class="fas fa-video me-2"></i> Download Video (MP4)</a>
+                                <a id="dlMusic" href="#" class="btn btn-outline-dark"><i class="fas fa-music me-2"></i> Download Musik (MP3)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="features" class="section-padding bg-light">
+        <div class="container text-center">
+            <h2 class="section-title">Kenapa Pilih TikSave Pro?</h2>
+            <div class="row mt-4">
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="icon-box"><i class="fas fa-bolt"></i></div>
+                        <h4>Sangat Cepat</h4>
+                        <p class="text-muted">Server kami memproses link Anda dalam hitungan detik. Tanpa menunggu lama.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                        <h4>Tanpa Watermark</h4>
+                        <p class="text-muted">Hasil unduhan bersih 100% tanpa logo TikTok di dalam video Anda.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="icon-box"><i class="fas fa-music"></i></div>
+                        <h4>Format MP3</h4>
+                        <p class="text-muted">Suka dengan lagunya? Anda bisa mengunduh audionya saja dengan kualitas jernih.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-5">
+                    <a class="footer-logo" href="#"><i class="fab fa-tiktok text-danger me-2"></i>TikSavePro</a>
+                    <p>Alat gratis terbaik untuk mengunduh konten TikTok favoritmu dengan mudah, cepat, dan tanpa watermark.</p>
+                </div>
+                <div class="col-md-2 offset-md-1 mb-4">
+                    <h6 class="text-white fw-bold mb-4">Navigasi</h6>
+                    <a href="#" class="footer-link">Beranda</a>
+                    <a href="#features" class="footer-link">Fitur</a>
+                    <a href="#faq" class="footer-link">FAQ</a>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-white fw-bold mb-4">Halaman Legal</h6>
+                    <a href="/privacy-policy" class="footer-link">Privacy Policy</a>
+                    <a href="/terms-of-service" class="footer-link">Terms of Service</a>
+                    <a href="/contact" class="footer-link">Kontak Kami</a>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="text-white fw-bold mb-4">Media Sosial</h6>
+                    <div class="d-flex fs-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5 border-secondary">
+            <p class="text-center small mb-0">&copy; 2026 TikSavePro. Tidak berafiliasi dengan TikTok.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        async function processVideo() {
+            const urlInput = document.getElementById('tiktokUrl');
+            const btnText = document.getElementById('btnText');
+            const btnLoader = document.getElementById('btnLoader');
+            const btnAction = document.getElementById('btnAction');
+            const resultArea = document.getElementById('resultArea');
+
+            if (!urlInput.value) { alert("Masukkan link TikTok dulu bro!"); return; }
+
+            btnText.classList.add('d-none');
+            btnLoader.classList.remove('d-none');
+            btnAction.disabled = true;
+
+            try {
+                const response = await fetch('/get_info', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ url: urlInput.value })
+                });
+                const data = await response.json();
+
+                if (data.error) {
+                    alert(data.error);
+                } else {
+                    document.getElementById('authorImg').src = data.author.avatar;
+                    document.getElementById('authorName').innerText = data.author.nickname;
+                    document.getElementById('authorUser').innerText = '@' + data.author.unique_id;
+                    document.getElementById('videoTitle').innerText = data.title;
+                    document.getElementById('statLike').innerText = data.digg_count.toLocaleString();
+                    document.getElementById('statComment').innerText = data.comment_count.toLocaleString();
+                    document.getElementById('statView').innerText = data.play_count.toLocaleString();
+
+                    const videoUrl = data.play || data.wmplay;
+                    const finalVideoUrl = videoUrl.startsWith('http') ? videoUrl : 'https://www.tikwm.com' + videoUrl;
+                    document.getElementById('videoSource').src = finalVideoUrl;
+                    document.getElementById('player').load();
+
+                    document.getElementById('dlVideo').href = `/proxy_download?url=${encodeURIComponent(finalVideoUrl)}&type=video&title=${data.id}`;
+                    document.getElementById('dlMusic').href = `/proxy_download?url=${encodeURIComponent(data.music)}&type=audio&title=${data.id}`;
+
+                    resultArea.style.display = 'block';
+                    resultArea.scrollIntoView({ behavior: 'smooth' });
+                }
+            } catch (err) {
+                alert("Terjadi kesalahan. Cek koneksi atau server kamu.");
+            } finally {
+                btnText.classList.remove('d-none');
+                btnLoader.classList.add('d-none');
+                btnAction.disabled = false;
+            }
+        }
+    </script>
+</body>
+</html>
